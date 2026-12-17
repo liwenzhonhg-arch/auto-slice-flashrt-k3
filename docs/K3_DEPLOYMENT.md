@@ -70,7 +70,7 @@ ASR 检查文本、segments、words 和 x_gateway。LLM 检查 choices、message
 
 ## 2. 获取代码与安装
 
-先在开发电脑确认最终提交和获准的个人仓库分支。将下面的 `REPO`、`BRANCH` 替换为实际推送成功的地址和分支。随后在宿主机进入已有容器。
+在宿主机进入已有容器。下方使用已公开的独立仓库和 `main` 分支。
 
 ```bash
 docker exec -it k3-ai-host bash
@@ -80,7 +80,7 @@ docker exec -it k3-ai-host bash
 
 ```bash
 APP=/workspace/apps/auto-slice
-REPO=https://github.com/OWNER/REPO.git
+REPO=https://github.com/liwenzhonhg-arch/auto-slice-flashrt-k3.git
 BRANCH=main
 ls -la "$APP"
 test ! -d "$APP/.git" || git -C "$APP" status --short --branch

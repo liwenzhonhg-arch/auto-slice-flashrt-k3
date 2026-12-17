@@ -4,8 +4,8 @@
 
 - 上游 [rainiko06/auto-slice](https://github.com/rainiko06/auto-slice) 默认分支为 `main`，本次克隆基于 `64c6c93c5e17a7bb1816148357e7adbc93e70da1`。
 - 代码适配提交为 `52e236e8d7042829d8a1ca189e7aa65cd4d73849`。最终交付提交包含本文件，使用 `git rev-parse HEAD` 获取。
-- 本地分支为 `main`。`origin` 指向 [liwenzhonhg-arch/auto-slice](https://github.com/liwenzhonhg-arch/auto-slice)。`upstream` 指向原仓库，推送地址已禁用。
-- 查询时个人 Fork 的 `main` 与上游 SHA 相同，账号有推送权限。该 Fork 为公开仓库，尚未获得公开发布的确认，当前未推送。需要确认公开可用，或指定有权限的私有独立仓库。
+- 本地分支为 `main`。`origin` 指向独立仓库 [liwenzhonhg-arch/auto-slice-flashrt-k3](https://github.com/liwenzhonhg-arch/auto-slice-flashrt-k3)。`upstream` 和 `public-fork` 的本地推送地址均已禁用。
+- 已确认允许公开发布。独立仓库使用 `main` 分支，最终提交可用 `git rev-parse HEAD` 查询。
 
 ## 修改文件
 
@@ -38,7 +38,6 @@
 
 - 真实 K3 安装、FlashCLI HTTP 联调、长视频性能和三模型同时驻留尚未验证。
 - ASR 1.0.0 元数据标记为 private、pre-release，部署前核对实际版本和授权。上游许可证元数据为空，附带素材的再分发授权需确认。
-- 公开发布条件和目标仓库尚待确认。当前没有远程推送成功记录。
 - 非流式接口无法直接测得 TTFT 和解码速度，宿主机模型内存需单独测量。
 
 ## K3 下一步
